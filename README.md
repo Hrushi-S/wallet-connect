@@ -206,6 +206,3 @@ For issues or questions:
 2. Review WalletConnect documentation
 3. Contact the development team
 
----
-
-Built with ❤️ for Finternet
